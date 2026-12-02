@@ -1,6 +1,4 @@
-"""columns names and the pander schema for raw c-mapss rows"""
-
-# against train_FD001, train_FD004 and test_FD002, and all three pass validation:
+"""columns names and the pandera schema for raw c-mapss rows"""
 from pathlib import Path
 import pandas as pd
 import pandera.pandas as pa
