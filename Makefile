@@ -6,7 +6,7 @@ down:
 	docker compose down
 
 data:
-	@echo "TODO: download C-MAPSS (block 0-1)"
+	uv run python scripts/download_cmapss.py
 
 train:
 	@echo "TODO: dvc repro (block 3-5)"
