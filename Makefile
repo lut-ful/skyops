@@ -1,3 +1,4 @@
+.PHONY: up down data train gate serve replay drift retrain rollback demo test lint loadtest
 up:
 	docker compose up -d mlflow
 
