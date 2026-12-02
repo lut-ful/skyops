@@ -26,7 +26,9 @@ def md5(path: Path) -> str:
 
 def download(url: str, dest: Path) -> None:
     tmp = dest.with_suffix(".part")
-    with httpx.stream("GET", url, follow_redirects=True, timeout=httpx.Timeout(30, read=300)) as r:
+    with httpx.stream(
+        "GET", url, follow_redirects=True, timeout=httpx.Timeout(30, read=300)
+    ) as r:
         r.raise_for_status()
         with tmp.open("wb") as f:
             for chunk in r.iter_bytes(1 << 20):
